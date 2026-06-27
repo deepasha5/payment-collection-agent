@@ -65,7 +65,7 @@ Type messages as a real user would. Type `exit` to quit.
 python eval.py
 ```
 
-Please comment out whatever test case you wish to run.Running them all together might result is latenc due to limited number of queries to llm.
+Please comment out whatever test case you wish to run.Running them all together might result is latency due to limited number of queries to llm.
 
 ---
 
